@@ -1,14 +1,21 @@
-class Solution {
-public:
-    void reverseString(vector<char>& s) {
-        // int left = 0;
-        // int right = s.size()-1;
-        // while(left<right){
-        //     swap(s[left], s[right]);
-        //     left++;
-        //     right--;
-        // }
+// class Solution {
+// public:
+//     void reverseString(vector<char>& s) {
+//         // int left = 0;
+//         // int right = s.size()-1;
+//         // while(left<right){
+//         //     swap(s[left], s[right]);
+//         //     left++;
+//         //     right--;
+//         // }
         
-        reverse(s.begin(),s.end());
-    }  
-};
+//         reverse(s.begin(),s.end());
+//     }  
+// };
+
+class Solution:
+    def reverseString(self, s: list[str]) -> None:
+        s.reverse()
+        
+
+        
